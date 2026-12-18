@@ -1,0 +1,540 @@
+fileFormatVersion: 2
+guid: e2ce38a0895c12047adcbbe6f37686d3
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Walking_B' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'upperleg.l' has translation animation that
+      will be discarded.\n\t'upperleg.r' has translation animation that will be discarded.\n\nClip
+      'Walking_A' has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'upperleg.l'
+      has translation animation that will be discarded.\n\t'upperleg.r' has translation
+      animation that will be discarded.\n\nClip 'Unarmed_Melee_Attack_Punch_A' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'upperarm.r' has
+      translation animation that will be discarded.\n\nClip 'Throw' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'upperarm.l' has translation
+      animation that will be discarded.\n\t'upperarm.r' has translation animation
+      that will be discarded.\n\t'upperleg.l' has translation animation that will
+      be discarded.\n\t'upperleg.r' has translation animation that will be discarded.\n\nClip
+      'Spellcast_Shoot' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.r'
+      has translation animation that will be discarded.\n\nClip 'Spellcast_Raise'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.r'
+      has translation animation that will be discarded.\n\t'upperleg.r' has translation
+      animation that will be discarded.\n\nClip 'Running_B' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'upperarm.l' has translation
+      animation that will be discarded.\n\t'upperarm.r' has translation animation
+      that will be discarded.\n\t'upperleg.l' has translation animation that will
+      be discarded.\n\t'upperleg.r' has translation animation that will be discarded.\n\nClip
+      'Running_A' has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.l'
+      has translation animation that will be discarded.\n\t'upperarm.r' has translation
+      animation that will be discarded.\n\t'upperleg.l' has translation animation
+      that will be discarded.\n\t'upperleg.r' has translation animation that will
+      be discarded.\n\nClip 'Interact' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'upperarm.r' has translation animation that will be discarded.\n\nClip
+      'Dualwield_Melee_Attack_Stab' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'upperarm.l' has translation animation that will be discarded.\n\t'upperarm.r'
+      has translation animation that will be discarded.\n\nClip 'Dualwield_Melee_Attack_Chop'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.l'
+      has translation animation that will be discarded.\n\t'upperarm.r' has translation
+      animation that will be discarded.\n\t'upperleg.l' has translation animation
+      that will be discarded.\n\t'upperleg.r' has translation animation that will
+      be discarded.\n\nClip 'Death_B' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'upperleg.l' has translation animation that will be discarded.\n\t'upperleg.r'
+      has translation animation that will be discarded.\n\nClip 'Death_A' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'upperleg.r' has translation
+      animation that will be discarded.\n\nClip '2H_Ranged_Shoot' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'upperarm.l' has translation
+      animation that will be discarded.\n\t'upperarm.r' has translation animation
+      that will be discarded.\n\t'upperleg.l' has translation animation that will
+      be discarded.\n\t'upperleg.r' has translation animation that will be discarded.\n\nClip
+      '2H_Ranged_Aiming' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.l'
+      has translation animation that will be discarded.\n\t'upperarm.r' has translation
+      animation that will be discarded.\n\t'upperleg.l' has translation animation
+      that will be discarded.\n\t'upperleg.r' has translation animation that will
+      be discarded.\n\nClip '2H_Melee_Attack_Stab' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'upperarm.r' has translation animation that
+      will be discarded.\n\nClip '2H_Melee_Attack_Chop' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'upperarm.l' has translation animation that
+      will be discarded.\n\t'upperarm.r' has translation animation that will be discarded.\n\nClip
+      '1H_Ranged_Shoot' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'upperarm.r'
+      has translation animation that will be discarded.\n\t'upperleg.l' has translation
+      animation that will be discarded.\n\nClip '1H_Melee_Attack_Stab' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'upperarm.r' has translation
+      animation that will be discarded.\n\t'upperleg.l' has translation animation
+      that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upperarm.l
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: lowerarm.l
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.l
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upperarm.r
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: lowerarm.r
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.r
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upperleg.l
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: lowerleg.l
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.l
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.l
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upperleg.r
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: lowerleg.r
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.r
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.r
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Frontier_Motion
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: -0.00000008515797, z: -0.00000008515796, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: control-toe-roll.l
+      parentName: 
+      position: {x: -0.17094494, y: 0.17561316, z: 0.4318545}
+      rotation: {x: 0.8663467, y: -0.000000049625882, z: -0.00000009060299, w: -0.49944308}
+      scale: {x: 1, y: 1, z: 1}
+    - name: control-heel-roll.l
+      parentName: 
+      position: {x: -0.000000010885776, y: 0.3628325, z: -0.0000000036676537}
+      rotation: {x: 0.00000008290597, y: -0.00000000745058, z: 1, w: 6.789299e-16}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: control-foot-roll.l
+      parentName: 
+      position: {x: 0.000000023184649, y: 0.21343601, z: 0.0000000066375065}
+      rotation: {x: 0.0000002359637, y: 0.39108443, z: 0.92035484, w: 0.000000044413675}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: heelIK.l
+      parentName: 
+      position: {x: 0.000000014528772, y: 0.16565001, z: 0.000000007133984}
+      rotation: {x: -0.39108443, y: 0.000000113854526, z: 0.00000008334566, w: 0.92035484}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: IK-foot.l
+      parentName: 
+      position: {x: -3.7238213e-10, y: 0.16565003, z: 0.000000022035149}
+      rotation: {x: 1, y: -4.44677e-14, z: -0.00000019470721, w: -0.00000013315805}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: IK-toe.l
+      parentName: 
+      position: {x: 0.000000015102765, y: 0.000000012679442, z: -0.00000001897386}
+      rotation: {x: 0.00000002980233, y: -7.1054274e-15, z: 0.000000017759135, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: control-toe-roll.r
+      parentName: 
+      position: {x: 0.17094502, y: -0.039185055, z: -0.07588263}
+      rotation: {x: -0.40170762, y: 0.00000009634025, z: 0.000000038928146, w: 0.915768}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: control-heel-roll.r
+      parentName: 
+      position: {x: 0.000000017181307, y: 0.3628325, z: 0.00000003418405}
+      rotation: {x: 0.00000008290596, y: 1.1796123e-15, z: 1, w: -6.1232435e-17}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: control-foot-roll.r
+      parentName: 
+      position: {x: -0.000000036568963, y: 0.21343602, z: -8.0115825e-10}
+      rotation: {x: 0.00000023596367, y: 0.39108443, z: 0.9203548, w: 0.00000004441367}
+      scale: {x: 1, y: 0.9999998, z: 0.99999976}
+    - name: heelIK.r
+      parentName: 
+      position: {x: -0.000000014620267, y: 0.16565, z: -0.00000002112748}
+      rotation: {x: -0.39108443, y: 0.00000011385446, z: 0.00000008334561, w: 0.9203548}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: IK-foot.r
+      parentName: 
+      position: {x: -0.0000000146202535, y: 0.16564997, z: 0.000000023110342}
+      rotation: {x: 1, y: -2.7729187e-14, z: -0.00000019470721, w: -0.00000013315805}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: IK-toe.r
+      parentName: 
+      position: {x: -0.000000045384308, y: 0.000000069631554, z: -0.0000000045264468}
+      rotation: {x: 0.000000007450582, y: -8.881785e-16, z: 0.000000017759135, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.9999999}
+    - name: elbowIK.l
+      parentName: 
+      position: {x: -0.45350754, y: 0.8811598, z: -0.88387614}
+      rotation: {x: -0.7071068, y: 0.000000070124045, z: 0.00000007012408, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: elbowIK.r
+      parentName: 
+      position: {x: 0.45350713, y: 0.8811597, z: -0.88387626}
+      rotation: {x: -0.7071068, y: 0.000000070124045, z: 0.00000007012408, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: handIK.l
+      parentName: 
+      position: {x: -0.51223505, y: 0.7619543, z: -0.15678579}
+      rotation: {x: 0.73317766, y: -0.020713417, z: -0.6794505, w: 0.019195756}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: handIK.r
+      parentName: 
+      position: {x: 0.49901372, y: 0.74577737, z: -0.030852078}
+      rotation: {x: 0.67436206, y: 0.08519083, z: 0.7276867, w: 0.09192671}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: hips
+      parentName: 
+      position: {x: -4.355746e-18, y: 0.36031142, z: 8.881784e-16}
+      rotation: {x: -1.7556418e-15, y: 0.00000010331727, z: -2.7787967e-22, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine
+      parentName: 
+      position: {x: -9.926167e-24, y: 0.19197747, z: -8.881784e-16}
+      rotation: {x: -0.043577906, y: 0.0019026422, z: 0.04357787, w: 0.99809736}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest
+      parentName: 
+      position: {x: -0.000000004947651, y: 0.37498793, z: 0.0000000018262687}
+      rotation: {x: 0.0000000029213398, y: 0.0000000093462384, z: -0.04361939, w: 0.99904823}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: head
+      parentName: 
+      position: {x: -0.000000004233814, y: 0.26879665, z: 0.000000004921272}
+      rotation: {x: 1.1449175e-16, y: -9.103829e-15, z: 1.6653345e-16, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: upperarm.l
+      parentName: 
+      position: {x: -0.21200733, y: 0.13413236, z: 0.00000007973472}
+      rotation: {x: -0.66384315, y: -0.08290251, z: 0.49578413, w: 0.55374867}
+      scale: {x: 0.9999994, y: 0.9999989, z: 1}
+    - name: lowerarm.l
+      parentName: 
+      position: {x: -0.000000029802322, y: 0.24189733, z: -0.00000006891787}
+      rotation: {x: 0.0000002032718, y: -0.000000087398305, z: 0.5638977, w: 0.82584465}
+      scale: {x: 1.0000007, y: 0.99999976, z: 0.99999994}
+    - name: wrist.l
+      parentName: 
+      position: {x: 0.000000014901161, y: 0.2600438, z: -0.00000012433156}
+      rotation: {x: -0.00000022755641, y: -0.000000006521574, z: -0.026658103, w: 0.99964464}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: hand.l
+      parentName: 
+      position: {x: -0.000000007450581, y: 0.073825724, z: 0.00000005448237}
+      rotation: {x: -0.34014243, y: 0.11028753, z: -0.09331666, w: 0.9292103}
+      scale: {x: 1.0000001, y: 1, z: 1.0000002}
+    - name: handslot.l
+      parentName: 
+      position: {x: 0.000000007450581, y: 0.09612526, z: -0.057499953}
+      rotation: {x: 0.09506646, y: 0.08489009, z: 0.70134026, w: 0.70134014}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: upperarm.r
+      parentName: 
+      position: {x: 0.21200733, y: 0.13413236, z: 0.00000006421828}
+      rotation: {x: 0.65034425, y: 0.08864643, z: 0.5972303, w: -0.46098816}
+      scale: {x: 0.99999934, y: 0.999999, z: 0.9999999}
+    - name: lowerarm.r
+      parentName: 
+      position: {x: -0.000000014901161, y: 0.24189717, z: 0.00000006891787}
+      rotation: {x: 0.00000020391289, y: 0.00000007319939, z: -0.45475733, w: 0.8906154}
+      scale: {x: 1.0000007, y: 0.9999998, z: 0.9999999}
+    - name: wrist.r
+      parentName: 
+      position: {x: 0.000000013969839, y: 0.26004386, z: -0.000000040978193}
+      rotation: {x: -0.00000023105012, y: -0.000000007453228, z: 0.0266581, w: 0.99964464}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1.0000001}
+    - name: hand.r
+      parentName: 
+      position: {x: -0.00000003891182, y: 0.07382584, z: 0.00000014117813}
+      rotation: {x: -0.3656373, y: -0.12989467, z: 0.052838862, w: 0.92013305}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: handslot.r
+      parentName: 
+      position: {x: 0.0000000018626451, y: 0.09612515, z: -0.057500083}
+      rotation: {x: 0.101435244, y: -0.059989046, z: -0.70217943, w: 0.7021796}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: upperleg.l
+      parentName: 
+      position: {x: -0.17094505, y: 0.11358726, z: 0.020000027}
+      rotation: {x: 0.945631, y: 0.00000015958733, z: -0.000000010326659, w: 0.32524157}
+      scale: {x: 1, y: 0.9999997, z: 1.0000013}
+    - name: lowerleg.l
+      parentName: 
+      position: {x: -0.000000031521772, y: 0.22707753, z: -0.000000019020133}
+      rotation: {x: 0.37661186, y: -0.00000007921478, z: 0.000000264931, w: 0.92637116}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: foot.l
+      parentName: 
+      position: {x: 0.00000000797907, y: 0.14943707, z: 4.667777e-10}
+      rotation: {x: -0.64451295, y: -0.000000032866406, z: 0.0000000037237557, w: 0.76459336}
+      scale: {x: 1, y: 1.0000002, z: 0.9999996}
+    - name: toes.l
+      parentName: 
+      position: {x: -3.2262903e-10, y: 0.16565, z: -0.000000018148764}
+      rotation: {x: 0.000000021077136, y: 0.9203548, z: -0.39108452, w: -0.00000015363749}
+      scale: {x: 1, y: 0.9999998, z: 1.0000001}
+    - name: upperleg.r
+      parentName: 
+      position: {x: 0.17094505, y: 0.11358729, z: -0.02}
+      rotation: {x: 0.9988674, y: -0.00000023593888, z: -0.00000004539127, w: -0.047580972}
+      scale: {x: 1, y: 0.99999994, z: 1.0000011}
+    - name: lowerleg.r
+      parentName: 
+      position: {x: -0.000000008162218, y: 0.22707753, z: -0.0000000039756123}
+      rotation: {x: 0.62082845, y: 0.000000053712867, z: -0.0000004330231, w: 0.78394645}
+      scale: {x: 1, y: 0.9999996, z: 1.000001}
+    - name: foot.r
+      parentName: 
+      position: {x: -0.000000049804584, y: 0.14943705, z: -2.455628e-10}
+      rotation: {x: -0.66567534, y: -0.00000029581568, z: 0.00000033856128, w: 0.74624145}
+      scale: {x: 1, y: 1.0000012, z: 0.9999994}
+    - name: toes.r
+      parentName: 
+      position: {x: 0.0000000065039973, y: 0.16565004, z: -0.000000020146974}
+      rotation: {x: -0.00000017974732, y: 0.76744276, z: -0.6411176, w: -0.000000023348852}
+      scale: {x: 1, y: 0.9999998, z: 1.0000001}
+    - name: kneeIK.l
+      parentName: 
+      position: {x: -0.1709449, y: 0.2923103, z: 0.5758124}
+      rotation: {x: 0.7071067, y: 0.0000002253338, z: 0.00000005002368, w: 0.7071069}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: kneeIK.r
+      parentName: 
+      position: {x: 0.17094518, y: 0.29231027, z: 0.5758123}
+      rotation: {x: 0.7071067, y: 0.000000034269966, z: -0.00000014104013, w: 0.7071069}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fadb75505e90364e88de4f2b82a4d09, type: 3}
+  m_Name: 前往营地
+  m_EditorClassIdentifier: 
+  title: 前往营地
+  description: 勇敢的英雄，我们正等待你的到来。来自地下世界的怪物入侵了城市，瘟疫吞噬了田野。你是我们生存下去的唯一希望。请前往军营与指挥官交谈，他会指引你的旅程。
+  objective: 抵达军营
+  targetProgress: 0
+  completingMode: 2
+  hasReward: 1
+  experience: 1000
+  coins: 0
+  items: []
+  destinationScene: 
+  progressKey: 

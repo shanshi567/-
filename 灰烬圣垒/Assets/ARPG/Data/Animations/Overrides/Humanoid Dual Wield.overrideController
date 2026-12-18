@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Humanoid Dual Wield
+  m_Controller: {fileID: 9100000, guid: b7a6235fe49f35142a4cdc4adc21cd35, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 01c647c22e41921419a9b538ad3c79c2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d3c8b1c6db008c64884ce918afdd0dff, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 47ede99e5c22e484980800755c4eb29a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a5fd72bc2680ca44da7fa5f3558f61ed, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 508fc6c14d27a4647b01ac395adeee6c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 78aac3a9b71620b459df6bb1182fc8dd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fc7ed1da6ffcdea489a46e5d52dbaa98, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d355ee7418f1a564a938a3cfc8b16bde, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6a60e55c530415344b4cd4a58b57203a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4036b1b01c645e142a69d5ac9fbc34dd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d42e36603bf1b2e48a85aeef761a0b1c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7a3df590558e1af4aade5317dbcedb43, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d8645eacda6130b46b59e003f708127a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4f9e1606a918c014da7c176d7e202c0a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: ef80fb3d341933e4fa833fb5b17c9284, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2b5c48e2fcea9994c8f1abc24a8dda3f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4c6135601c3bf4a48ad7fd4a6e3e4e3e, type: 2}
+    m_OverrideClip: {fileID: 0}

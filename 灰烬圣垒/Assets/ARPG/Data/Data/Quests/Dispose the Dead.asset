@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fadb75505e90364e88de4f2b82a4d09, type: 3}
+  m_Name: 安息亡者
+  m_EditorClassIdentifier: 
+  title: 安息亡者
+  description: 在一场惨烈的战斗后，我失去了许多同伴。更可怕的是，他们的遗体被复活成了亡灵军队。我急需你的帮助终结这场亵渎，让阵亡的士兵终于得以安息。
+  objective: 击败 10 个僵尸
+  targetProgress: 10
+  completingMode: 1
+  hasReward: 1
+  experience: 1500
+  coins: 2500
+  items: []
+  destinationScene: 
+  progressKey: zombie

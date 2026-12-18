@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|d:\\unityproject\\arpg_3dgame_dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\states\\movetodestinationentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\states\\movetodestinationentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\entitystatemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\entitystatemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\entitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\entitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|d:\\unityproject\\arpg_3dgame_dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\states\\attackentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\states\\attackentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\assets\\arpg\\core\\entity\\states\\idleentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA704AF-5874-64A4-D2BF-A051F8270201}|Assembly-CSharp.csproj|solutionrelative:assets\\arpg\\core\\entity\\states\\idleentitystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoveToDestinationEntityState.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\MoveToDestinationEntityState.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\States\\MoveToDestinationEntityState.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\MoveToDestinationEntityState.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\States\\MoveToDestinationEntityState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:22:53.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IdleEntityState.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\IdleEntityState.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\States\\IdleEntityState.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\IdleEntityState.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\States\\IdleEntityState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:58:34.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntityStateMachine.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\EntityStateMachine.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\EntityStateMachine.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\EntityStateMachine.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\EntityStateMachine.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAASwDMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:50.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EntityState.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\EntityState.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\EntityState.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\EntityState.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\EntityState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:54.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\Entity.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\Entity.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\Entity.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\Entity.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:51:55.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttackEntityState.cs",
+              "DocumentMoniker": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\AttackEntityState.cs",
+              "RelativeDocumentMoniker": "Assets\\ARPG\\Core\\Entity\\States\\AttackEntityState.cs",
+              "ToolTip": "D:\\unityProject\\ARPG_3DGame_Dark\\\u7070\u70EC\u5723\u5792\\Assets\\ARPG\\Core\\Entity\\States\\AttackEntityState.cs",
+              "RelativeToolTip": "Assets\\ARPG\\Core\\Entity\\States\\AttackEntityState.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvw8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:51:30.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

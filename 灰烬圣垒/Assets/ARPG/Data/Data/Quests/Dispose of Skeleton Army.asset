@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fadb75505e90364e88de4f2b82a4d09, type: 3}
+  m_Name: 清剿骷髅军团
+  m_EditorClassIdentifier: 
+  title: 清剿骷髅军团
+  description: 骷髅占据了通往城市的道路。我们已经清理了大部分怪物，也付出了惨重代价。仍有一些敌人游荡，请消灭剩下的怪物，夺回这条道路。
+  objective: 消灭 10 个骷髅
+  targetProgress: 10
+  completingMode: 1
+  experience: 2500
+  coins: 3500
+  items: []
+  destinationScene: 
+  progressKey: skeleton
